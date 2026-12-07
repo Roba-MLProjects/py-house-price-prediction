@@ -21,6 +21,7 @@ Predicts residential property sale prices (`SalePrice`) on the Kaggle **House Pr
 pynexia_house-price-prediction/
 ├── .gitignore
 ├── README.md
-├── requirements.txt
-├── house_price_prediction.py              # or .ipynb notebook
+
+├── house_price_prediction.ipynb              
+ notebook
 └── house_price_actual_vs_predicted.png    # Generated evaluation plot
